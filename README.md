@@ -52,11 +52,11 @@ Notebooks que reproduzem cada número do artigo, **sem retreinar nada**.
 
 | Notebook | O que faz | Datasets de entrada |
 |---|---|---|
-| `modulo-08-pearson-corrigido` | Correlação de Pearson entre as probabilidades das 7 classes (modelo multiclasse ResNet50V2, teste n = 999). Complementar, não entra no artigo. | `0-dados-modulo-1`, `tcc-multi7-pesos` |
-| `modulo-09-rastreabilidade-metricas` | Métricas com TTA (Tabela 1), matrizes de confusão, curvas ROC, McNemar e contagem de parâmetros (2,60M / 24,11M / 20,68M). | `tcc-predicoes-numpy` |
-| `modulo-10-rastreabilidade-unet-tabela2` | IoU de validação da U-Net (0,7907), tamanhos do split (7.991/1.025/999), contagem por classe (Tabela 2) e conferência de MD5 dos checkpoints da U-Net. | `0-dados-modulo-1`, dataset de segmentação, `skin-cancer-mnist-ham10000`, modelo `meu-modelo-unet` |
-| `modulo-11-gradcam-compacto` | Grad-CAM de um melanoma e um nevo nas três arquiteturas, com seleção rastreável dos casos. Não entra no artigo (falta de espaço). | `0-dados-modulo-1`, `tcc-pesos-finais-seguros` |
-| `modulo-12-intervalos-confianca-bootstrap` | ICs de 95% por *bootstrap* (por imagem e por lesão) e diferenças pareadas entre arquiteturas, a partir das predições salvas. | `tcc-predicoes-numpy`, `0-dados-modulo-1` |
+| `m-dulo-8.ipynb` | Correlação de Pearson entre as probabilidades das 7 classes (modelo multiclasse ResNet50V2, teste n = 999). Complementar, não entra no artigo. | `0-dados-modulo-1`, `tcc-multi7-pesos` |
+| `m-dulo-9-rastreabilidade-das-m-tricas-do-artigo.ipynb` | Métricas com TTA (Tabela 1), matrizes de confusão, curvas ROC, McNemar e contagem de parâmetros (2,60M / 24,11M / 20,68M). | `tcc-predicoes-numpy` |
+| `m-dulo-10-rastreabilidade-unet-tabela2.ipynb` | IoU de validação da U-Net (0,7907), tamanhos do split (7.991/1.025/999), contagem por classe (Tabela 2) e conferência de MD5 dos checkpoints da U-Net. | `0-dados-modulo-1`, dataset de segmentação, `skin-cancer-mnist-ham10000`, modelo `meu-modelo-unet` |
+| `m-dulo-11.ipynb` | Grad-CAM de um melanoma e um nevo nas três arquiteturas, com seleção rastreável dos casos. Não entra no artigo (falta de espaço). | `0-dados-modulo-1`, `tcc-pesos-finais-seguros` |
+| `m-dulo-12-intervalos-de-confian-a-bootstrap-e.ipynb` | ICs de 95% por *bootstrap* (por imagem e por lesão) e diferenças pareadas entre arquiteturas, a partir das predições salvas. | `tcc-predicoes-numpy`, `0-dados-modulo-1` |
 
 ### `experimentos_preliminares_descartados/`
 Experimentos exploratórios anteriores à metodologia final. Não fazem parte do pipeline oficial nem dos resultados do artigo. O notebook que gera `HAM10000_Recortado_Gabarito` (recorte com as máscaras de especialista) está aqui.
